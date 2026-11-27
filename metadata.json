@@ -1,0 +1,8 @@
+{
+  "name": "Soberanos das Areias: O Deserto Petrificado",
+  "description": "MMORPG 2D pixel-art de mundo aberto no Deserto Petrificado com Obeliscos de Restauração, Alquimia Combinatória, Forja +0 a +10, PvP/Co-op em tempo real e Montarias Soberanas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

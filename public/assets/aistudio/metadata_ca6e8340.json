@@ -1,0 +1,8 @@
+{
+  "name": "Khar-Zul: Areias do Exílio",
+  "description": "MMORPG sandbox de deserto em pixel-art 2.5D com mapa concêntrico aberto, áreas seguras e PvP, santuários elementais, mineração e progressão modular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
